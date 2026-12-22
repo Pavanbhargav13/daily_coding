@@ -4,10 +4,10 @@ for i in range(n):
         start = 1
     else:
         start = 0
-    for j in range(i):
-        print(start)
+    for j in range(i + 1):
+        print(start, end= " ")
         if start == 1:
-            print(start - 1, end= "")
+            start -= 1
         else:
-            print(start, end= "")
-        
+            start += 1         
+    print()
